@@ -475,7 +475,7 @@
         prefersReduced,
         showFolds: false,
         showSeams: false,
-        camera: { az: -14, el: 4, dist: 1.88 },
+        camera: { az: -14, el: 4, dist: 2.55 },
       });
     }
 

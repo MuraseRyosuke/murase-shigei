@@ -1204,7 +1204,11 @@
 
       const az = (this.cam.az * Math.PI) / 180;
       const el = (this.cam.el * Math.PI) / 180;
-      const d = this.cam.dist;
+      const portraitBoost =
+        this.mode === "hero" && this.aspect && this.aspect < 0.85
+          ? Math.min(1.28, 0.85 / Math.max(0.45, this.aspect))
+          : 1.0;
+      const d = this.cam.dist * portraitBoost;
       const eye = [
         d * Math.cos(el) * Math.sin(az),
         d * Math.sin(el) + 0.015,
