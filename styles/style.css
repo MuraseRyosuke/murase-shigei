@@ -60,6 +60,7 @@
 
 html {
   scroll-behavior: smooth;
+  overflow-x: clip;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
@@ -742,6 +743,7 @@ body {
   align-items: center;
   cursor: pointer;
   touch-action: none;
+  overflow-x: clip;
   z-index: 10;
 }
 
