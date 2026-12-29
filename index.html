@@ -1,0 +1,688 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>村瀨紙芸</title>
+  <meta name="description" content="今度の村瀨は！ペーパークラフトだ〜！！ 展開図PDFと3D組み立てガイド。" />
+  <link rel="icon" type="image/png" sizes="64x64" href="assets/favicon.png" />
+  <link rel="icon" href="favicon.ico" sizes="any" />
+  <link rel="apple-touch-icon" sizes="180x180" href="assets/apple-touch-icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@400;500;700;900&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles/style.css" />
+</head>
+<body>
+  <!-- Shared SVG symbol sprite (single source of truth for scissors & tool diagram) -->
+  <svg class="svg-defs" aria-hidden="true">
+    <defs>
+      <symbol id="icon-scissors" viewBox="-28 -16 60 32" overflow="visible">
+        <path d="M-2,-2 L26,-4.5 L29,-2.8 L-2,1.2 Z" fill="#D5D7DB" stroke="#1e1e1e" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M-2,2 L26,4.5 L29,2.8 L-2,-1.2 Z" fill="#F1F3F6" stroke="#1e1e1e" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M-2,-1 L-13,-6" stroke="#1e1e1e" stroke-width="2.1" stroke-linecap="round"/>
+        <path d="M-2,1 L-13,6" stroke="#1e1e1e" stroke-width="2.1" stroke-linecap="round"/>
+        <ellipse cx="-19" cy="-8" rx="7.2" ry="4.6" transform="rotate(14 -19 -8)" fill="#6B7280" stroke="#1e1e1e" stroke-width="1.5"/>
+        <ellipse cx="-19" cy="-8" rx="3.8" ry="2.2" transform="rotate(14 -19 -8)" fill="#FFFFFF" stroke="#1e1e1e" stroke-width="1.1"/>
+        <ellipse cx="-19" cy="8" rx="7.2" ry="4.6" transform="rotate(-14 -19 8)" fill="#6B7280" stroke="#1e1e1e" stroke-width="1.5"/>
+        <ellipse cx="-19" cy="8" rx="3.8" ry="2.2" transform="rotate(-14 -19 8)" fill="#FFFFFF" stroke="#1e1e1e" stroke-width="1.1"/>
+        <circle cx="0" cy="0" r="1.6" fill="#1e1e1e" stroke="none"/>
+      </symbol>
+      <symbol id="diagram-tools" viewBox="0 0 280 236">
+        <g fill="none" stroke="#1e1e1e" stroke-linecap="round" stroke-linejoin="round">
+          <!-- 1. A4 Pattern Sheet -->
+          <g transform="translate(22,30) rotate(-6)">
+            <rect x="0" y="0" width="44" height="58" rx="1.5" fill="#F8F8F5" stroke="#1e1e1e" stroke-width="1.8"/>
+            <polygon points="8,14 22,8 30,22 14,28" fill="#D8DCE6" stroke="#1e1e1e" stroke-width="1.2"/>
+            <polygon points="24,30 38,34 34,50 18,46" fill="#C9CDD8" stroke="#1e1e1e" stroke-width="1.2"/>
+            <line x1="8" y1="36" x2="15" y2="36" stroke="#1e1e1e" stroke-width="1" stroke-dasharray="2 2"/>
+            <line x1="6" y1="53" x2="36" y2="53" stroke="#999" stroke-width="1"/>
+          </g>
+          <text x="58" y="20" font-size="11.5" font-weight="700" fill="#1e1e1e" stroke="none">展開図（A4）</text>
+          <path d="M56 22 Q46 24 44 31" stroke-width="1.35"/>
+          <path d="M41.5 27.5 L44 31.5 L47.5 28.5" stroke-width="1.35"/>
+
+          <!-- 2. Scissors -->
+          <g transform="translate(202,60) rotate(-24) scale(1.04)">
+            <use href="#icon-scissors" x="-28" y="-16" width="60" height="32"/>
+          </g>
+          <text x="206" y="20" text-anchor="middle" font-size="11.2" font-weight="700" fill="#1e1e1e" stroke="none">ハサミ / デザインナイフ</text>
+          <path d="M210 25 Q218 32 214 40" stroke-width="1.35"/>
+          <path d="M211 36.5 L214 40.5 L217.5 37.5" stroke-width="1.35"/>
+
+          <!-- 3. Metal Ruler -->
+          <g transform="translate(18,128) rotate(8)">
+            <rect x="0" y="0" width="96" height="19" rx="2" fill="#D7DAE0" stroke="#1e1e1e" stroke-width="1.8"/>
+            <line x1="10" y1="0" x2="10" y2="7" stroke-width="1.2"/>
+            <line x1="20" y1="0" x2="20" y2="5" stroke-width="1.1"/>
+            <line x1="30" y1="0" x2="30" y2="8" stroke-width="1.2"/>
+            <line x1="40" y1="0" x2="40" y2="5" stroke-width="1.1"/>
+            <line x1="50" y1="0" x2="50" y2="8" stroke-width="1.2"/>
+            <line x1="60" y1="0" x2="60" y2="5" stroke-width="1.1"/>
+            <line x1="70" y1="0" x2="70" y2="8" stroke-width="1.2"/>
+            <line x1="80" y1="0" x2="80" y2="5" stroke-width="1.1"/>
+            <line x1="90" y1="0" x2="90" y2="7" stroke-width="1.2"/>
+          </g>
+          <text x="20" y="114" font-size="11.5" font-weight="700" fill="#1e1e1e" stroke="none">金属定規</text>
+          <path d="M68 111 Q82 114 84 126" stroke-width="1.35"/>
+          <path d="M80.5 122.5 L84 126.5 L87.5 122.5" stroke-width="1.35"/>
+
+          <!-- 4. Wood Glue Bottle -->
+          <g transform="translate(212,118) rotate(5)">
+            <path d="M6,26 Q6,18 14,16 L28,16 Q36,18 36,26 L36,62 Q36,67 31,67 L11,67 Q6,67 6,62 Z" fill="#F5DF58" stroke="#1e1e1e" stroke-width="1.8"/>
+            <rect x="10" y="34" width="22" height="22" rx="1.5" fill="#FBF4B8" stroke="#1e1e1e" stroke-width="1.2"/>
+            <rect x="14" y="10" width="14" height="6" rx="1" fill="#D93B30" stroke="#1e1e1e" stroke-width="1.5"/>
+            <path d="M17,10 L19.2,0 L22.8,0 L25,10 Z" fill="#D93B30" stroke="#1e1e1e" stroke-width="1.5"/>
+          </g>
+          <text x="196" y="106" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e1e1e" stroke="none">木工用ボンド</text>
+          <path d="M210 110 Q218 113 220 120" stroke-width="1.35"/>
+          <path d="M217 116.5 L220 120.5 L223.5 117" stroke-width="1.35"/>
+
+          <!-- 5. Dead Ballpoint Pen -->
+          <g transform="translate(106,188) rotate(-14)">
+            <rect x="0" y="-4.5" width="54" height="9" rx="2.5" fill="#FFFFFF" stroke="#1e1e1e" stroke-width="1.7"/>
+            <rect x="-12" y="-4.5" width="14" height="9" rx="1" fill="#59606E" stroke="#1e1e1e" stroke-width="1.6"/>
+            <polygon points="-12,-4.2 -24,-0.8 -24,0.8 -12,4.2" fill="#D1D5DB" stroke="#1e1e1e" stroke-width="1.5"/>
+            <circle cx="-24.6" cy="0" r="1.4" fill="#1e1e1e" stroke="none"/>
+            <rect x="54" y="-2.5" width="5" height="5" rx="1" fill="#1e1e1e" stroke="none"/>
+            <path d="M36,-4.5 L36,-8.5 L16,-8.5 L16,-4.5" stroke-width="1.5"/>
+          </g>
+          <text x="108" y="224" text-anchor="middle" font-size="11.5" font-weight="700" fill="#1e1e1e" stroke="none">インク切れボールペン</text>
+          <path d="M168 220 Q180 212 174 196" stroke-width="1.35"/>
+          <path d="M171.5 200.5 L174 195.5 L177.5 199" stroke-width="1.35"/>
+        </g>
+      </symbol>
+    </defs>
+  </svg>
+  <a href="#main" class="skip-link">本文へスキップ</a>
+
+  <header class="site-nav">
+    <div class="container site-nav__inner">
+      <a href="#" class="nav-brand">
+        <span class="nav-brand__title">村瀨紙芸</span>
+        <span class="nav-brand__sub">1/3.6</span>
+      </a>
+      <nav class="nav-links" aria-label="ページ内ナビゲーション">
+        <a href="#assembly" class="nav-link">作り方</a>
+        <a href="#download" class="pill-btn pill-btn--primary pill-btn--sm">ダウンロード</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- Hero Section -->
+    <section class="hero" aria-labelledby="hero-heading">
+      <div class="hero-bg-stage" id="hero-viewer" aria-hidden="true"></div>
+      <div class="container hero__overlay">
+        <div class="hero__top">
+          <h1 id="hero-heading" class="hero__title">村瀨紙芸</h1>
+          <p class="hero__subtitle">1/3.6</p>
+        </div>
+        <div class="hero__bottom">
+          <p class="hero__desc">
+            今度の村瀨は！ペーパークラフトだ〜！！
+          </p>
+          <div class="hero__actions">
+            <a href="#download" class="pill-btn pill-btn--primary">展開図をダウンロード</a>
+            <a href="#assembly" class="pill-btn pill-btn--outline">作り方を見る</a>
+          </div>
+          <div class="hero__specs">
+            <div>
+              <span class="spec-val">A4 1枚</span>
+              <span class="spec-lbl">印刷目安</span>
+            </div>
+            <div>
+              <span class="spec-val">8</span>
+              <span class="spec-lbl">パーツ</span>
+            </div>
+            <div>
+              <span class="spec-val">25〜45分</span>
+              <span class="spec-lbl">制作目安</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Prep Section: Compact 3-Column Bento Grid (Tools card opens full 6-panel comic modal) -->
+    <section id="prep" class="prep-band" aria-label="準備">
+      <div class="container prep-grid">
+        <div id="open-comic-modal" class="bento-card bento-card--tools" role="button" tabindex="0" aria-haspopup="dialog" aria-controls="comic-lightbox" title="クリックして詳細を見る">
+          <h2 class="bento-card__title">用意するもの</h2>
+          <div class="ikea-frame ikea-frame--tools">
+            <svg viewBox="0 0 280 236" role="img" aria-label="用意するもの：展開図A4、ハサミまたはデザインナイフ、金属定規、木工用ボンド、インク切れボールペン">
+              <use href="#diagram-tools" />
+            </svg>
+          </div>
+          <p class="bento-card__text">
+            少し厚めのマット紙やケント紙（0.15〜0.20mm程度）に印刷しておくと、ぐっと<span class="nowrap">組みやすくなります。</span>
+          </p>
+        </div>
+
+        <div class="bento-card">
+          <h2 class="bento-card__title">切る前に、折り筋をつけておきましょう</h2>
+          <div class="ikea-frame">
+            <svg viewBox="0 0 260 94" fill="none" stroke="#1a1d24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="定規とインク切れのボールペンで外側の目盛り同士をなぞって折り筋を入れてから切る図解">
+              <!-- Frame 1: Ruler + Ballpoint Pen scoring between outer ticks -->
+              <rect x="6" y="8" width="114" height="78" rx="6" fill="#FFFFFF" stroke="#1a1d24" stroke-width="1.5"/>
+              <text x="14" y="23" font-size="11" font-weight="700" fill="#1a1d24" stroke="none">1</text>
+              <!-- Part polygon with subtle outer ticks -->
+              <polygon points="34,64 56,28 88,36 96,68" fill="#EEF1F6" stroke="#1a1d24" stroke-width="1.6"/>
+              <line x1="56" y1="19" x2="56" y2="26" stroke="#0070F3" stroke-width="2.2"/>
+              <line x1="56" y1="70" x2="56" y2="77" stroke="#0070F3" stroke-width="2.2"/>
+              <!-- Ruler aligned beside crease -->
+              <rect x="44" y="21" width="10.5" height="54" rx="1.5" fill="#E5E7EB" stroke="#1a1d24" stroke-width="1.35"/>
+              <line x1="51.5" y1="27" x2="54.5" y2="27" stroke="#6B7280" stroke-width="1"/>
+              <line x1="51.5" y1="36" x2="54.5" y2="36" stroke="#6B7280" stroke-width="1"/>
+              <line x1="51.5" y1="45" x2="54.5" y2="45" stroke="#6B7280" stroke-width="1"/>
+              <line x1="51.5" y1="54" x2="54.5" y2="54" stroke="#6B7280" stroke-width="1"/>
+              <line x1="51.5" y1="63" x2="54.5" y2="63" stroke="#6B7280" stroke-width="1"/>
+              <!-- Crease line indented by pen -->
+              <path d="M56 28 L56 66" stroke="#0070F3" stroke-width="1.8" stroke-dasharray="3.5 2.5"/>
+              <!-- Ballpoint pen (angled cleanly onto the crease line) -->
+              <g transform="translate(56,42) rotate(-32)">
+                <!-- Pen barrel -->
+                <rect x="9" y="-3.2" width="26" height="6.4" rx="2" fill="#FFFFFF" stroke="#1a1d24" stroke-width="1.5"/>
+                <!-- Rubber grip -->
+                <rect x="5" y="-3.2" width="6" height="6.4" rx="0.8" fill="#4A505E" stroke="#1a1d24" stroke-width="1.3"/>
+                <!-- Knock clicker -->
+                <rect x="35" y="-1.7" width="3.5" height="3.4" rx="1" fill="#1a1d24" stroke="none"/>
+                <!-- Tapered cone tip -->
+                <polygon points="5,-3.0 0.6,-0.7 0.6,0.7 5,3.0" fill="#D1D5DB" stroke="#1a1d24" stroke-width="1.3"/>
+                <!-- Ball tip dot -->
+                <circle cx="0" cy="0" r="1.2" fill="#1a1d24" stroke="none"/>
+              </g>
+              <!-- Tiny downward press motion arrow -->
+              <path d="M62 56 L62 64 M59.5 61.5 L62 64.5 L64.5 61.5" stroke="#0070F3" stroke-width="1.4"/>
+              <!-- Arrow between frames -->
+              <path d="M124 47 L136 47 M132 42 L137 47 L132 52" stroke="#1a1d24" stroke-width="2"/>
+              <!-- Frame 2: Cut along solid edge (outer ticks trimmed away, crease remains!) -->
+              <rect x="140" y="8" width="114" height="78" rx="6" fill="#FFFFFF" stroke="#1a1d24" stroke-width="1.5"/>
+              <text x="148" y="23" font-size="11" font-weight="700" fill="#1a1d24" stroke="none">2</text>
+              <!-- Part with crease kept cleanly inside -->
+              <polygon points="164,64 186,28 218,36 226,68" fill="#FFFFFF" stroke="#1a1d24" stroke-width="1.8"/>
+              <path d="M186 28 L186 66" stroke="#7E8FA8" stroke-width="1.3" stroke-dasharray="3 3"/>
+              <!-- Unified scissors angled along top-right cut edge -->
+              <g transform="translate(220,30) rotate(-148) scale(0.84)">
+                <use href="#icon-scissors" x="-28" y="-16" width="60" height="32"/>
+              </g>
+            </svg>
+          </div>
+          <p class="bento-card__text">
+            顔などに折り線を印刷していないので、切り抜く前に外側の目盛り同士を定規で結んで、<strong>インク切れのボールペン</strong>（先の丸い棒でもOK）で軽くなぞってへこみをつけておきます。切ってしまうと目盛りも消えてしまうので、最初にやっておくのがコツです。
+          </p>
+        </div>
+
+        <div class="bento-card bento-card--warn">
+          <h2 class="bento-card__title">できれば1人で作るのがおすすめです</h2>
+          <div class="ikea-frame">
+            <svg viewBox="0 0 260 92" fill="none" stroke="#1a1d24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="1人で作ると○、複数人で人の顔を作ると変な目で見られるため×の図解">
+              <!-- Left: Solo OK -->
+              <rect x="6" y="8" width="114" height="76" rx="6" fill="#FFFFFF" stroke="#1a1d24" stroke-width="1.5"/>
+              <circle cx="104" cy="22" r="7.5" fill="none" stroke="#0F766E" stroke-width="2.4"/>
+              <!-- Desk + 1 person + real 3D bust miniature -->
+              <line x1="18" y1="70" x2="106" y2="70" stroke="#1a1d24" stroke-width="2"/>
+              <circle cx="44" cy="36" r="8" fill="#FFFFFF"/>
+              <path d="M32 70 Q32 48 44 48 Q56 48 56 70" fill="#FFFFFF"/>
+              <image href="assets/bust_mini.png" x="62" y="34" width="36" height="36" preserveAspectRatio="xMidYMax meet"/>
+              <!-- Right: Group NOT recommended -->
+              <rect x="140" y="8" width="114" height="76" rx="6" fill="#FFFFFF" stroke="#1a1d24" stroke-width="1.5"/>
+              <path d="M233 15 L246 28 M246 15 L233 28" stroke="#C81E32" stroke-width="2.6"/>
+              <!-- Desk + 2 people crowded around real 3D bust miniature -->
+              <line x1="148" y1="70" x2="218" y2="70" stroke="#1a1d24" stroke-width="2"/>
+              <circle cx="160" cy="37" r="6.8" fill="#FFFFFF"/>
+              <path d="M150 70 Q150 48 160 48 Q170 48 170 70" fill="#FFFFFF"/>
+              <image href="assets/bust_mini.png" x="169" y="42" width="28" height="28" preserveAspectRatio="xMidYMax meet"/>
+              <circle cx="204" cy="37" r="6.8" fill="#FFFFFF"/>
+              <path d="M194 70 Q194 48 204 48 Q214 48 214 70" fill="#FFFFFF"/>
+              <!-- Bystander giving deadpan side-eye -->
+              <circle cx="234" cy="42" r="7.8" fill="#EEF1F6" stroke="#1a1d24" stroke-width="1.8"/>
+              <!-- Half-lidded flat brows + pupils shifted left -->
+              <line x1="228.5" y1="40.5" x2="232.2" y2="40.5" stroke="#1a1d24" stroke-width="1.4"/>
+              <line x1="233.7" y1="40.5" x2="237.4" y2="40.5" stroke="#1a1d24" stroke-width="1.4"/>
+              <circle cx="229.6" cy="42.1" r="1.05" fill="#1a1d24" stroke="none"/>
+              <circle cx="234.8" cy="42.1" r="1.05" fill="#1a1d24" stroke="none"/>
+              <!-- Flat unimpressed mouth -->
+              <line x1="231.5" y1="46" x2="235.8" y2="46" stroke="#1a1d24" stroke-width="1.4"/>
+              <path d="M224 70 Q224 52 234 52 Q244 52 244 70" fill="#EEF1F6" stroke="#1a1d24" stroke-width="1.8"/>
+              <!-- Clean horizontal dotted side-eye gaze line toward the group -->
+              <line x1="223" y1="42" x2="211" y2="42" stroke="#6B7280" stroke-width="1.35" stroke-dasharray="2.2 2.4"/>
+            </svg>
+          </div>
+          <p class="bento-card__text">
+            複数人で作っていると、人の顔を黙々と組み立てるちょっと不思議な光景に変な目で見られることがあります。落ち着いて作れるよう、1人での制作を<span class="nowrap">おすすめします。</span>
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Scoped Assembly Section -->
+    <div id="assembly-scope">
+      <nav class="progress-rail" aria-label="組み立てステップ">
+        <div class="container progress-rail__inner" id="rail-list"></div>
+        <div class="progress-rail__track" id="rail-seekbar" role="slider" tabindex="0" aria-label="組み立て工程シークバー" aria-valuemin="0" aria-valuemax="9" aria-valuenow="0">
+          <div class="progress-rail__bar">
+            <div class="progress-rail__fill" id="rail-fill"></div>
+          </div>
+        </div>
+      </nav>
+
+      <section id="assembly" class="assembly-track" aria-label="組み立て手順">
+        <div class="assembly-sticky">
+          <div class="container assembly-grid">
+            <!-- Vertically Centered 3D Stage -->
+            <div class="stage-pane">
+              <div class="stage-frame">
+                <div class="stage-viewport" id="viewer-viewport">
+                  <div class="stage-hud">
+                    <div class="hud-badge" aria-live="polite">
+                      <span class="part-dot" id="hud-dot">0</span>
+                      <span id="hud-title">展開図（切り出し）</span>
+                    </div>
+                    <div class="hud-right">
+                      <span class="hud-phase" id="hud-phase">展開図</span>
+                      <span class="hud-step-count" id="hud-step-count" aria-label="工程 0 / 9"><span class="frac-num">0</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                    </div>
+                  </div>
+
+                  <div class="stage-dock" role="toolbar" aria-label="3D表示切り替え">
+                    <div class="dock-seg" role="group" aria-label="表示モード">
+                      <button type="button" id="mode-texture" class="dock-btn" aria-pressed="true">質感</button>
+                      <button type="button" id="mode-parts" class="dock-btn" aria-pressed="false">パーツ</button>
+                    </div>
+                    <span class="dock-sep" aria-hidden="true"></span>
+                    <button type="button" id="toggle-folds" class="dock-toggle" aria-pressed="true">折り線</button>
+                    <button type="button" id="toggle-seams" class="dock-toggle" aria-pressed="true">接着辺</button>
+                    <span class="dock-sep" aria-hidden="true"></span>
+                    <button type="button" id="btn-replay-fold" class="dock-btn dock-btn--replay" disabled>折り方を再生</button>
+                    <button type="button" id="btn-reset-cam" class="dock-btn" aria-label="視点をリセット" title="視点リセット">視点リセット</button>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <!-- Box-Free Vertically Centered Step Panel Stage (crossfades on scroll) -->
+            <div class="step-stage" id="assembly-chapters" aria-live="polite">
+            <article id="step-0" class="step-panel is-active" data-step="0">
+              <div class="chapter__head">
+                <span class="chapter__index" aria-label="工程 0 / 9"><span class="frac-num">0</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                <span class="chapter__part-tag" style="background:#1a1d24;">展開図</span>
+                <span class="chapter__time">約 5〜8分</span>
+              </div>
+              <h2 class="chapter__title">まずは台紙から顔をくり抜きます</h2>
+              <p class="chapter__text">
+                印刷した展開図から、<span class="kw-mtn">青い線</span>で囲まれた <strong class="kw-part">Part A（顔）</strong> を切り出しましょう。
+              </p>
+              <div class="fold-legend">
+                <span class="legend-item"><span class="swatch swatch--mtn"></span>山折り</span>
+                <span class="legend-item"><span class="swatch swatch--val"></span>谷折り</span>
+                <span class="legend-item"><span class="swatch swatch--seam"></span>接着辺</span>
+              </div>
+            </article>
+
+            <article id="step-1" class="step-panel" data-step="1">
+              <div class="chapter__head">
+                <span class="chapter__index" aria-label="工程 1 / 9"><span class="frac-num">1</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                <span class="chapter__part-tag" style="background:#0070F3;">1. 顔 (A)</span>
+                <span class="chapter__time">約 4〜6分</span>
+              </div>
+              <h2 class="chapter__title">顔のパーツを立体にしていきます</h2>
+              <p class="chapter__text">
+                顔まわりの折り目はぜんぶ<span class="kw-mtn">山折り</span>です。<span class="kw-warn">きつく折りすぎず</span>、指の腹でふんわり角度をつけながら立体にして、最後に<span class="kw-part">眉間の切り込み（辺 2）</span>を裏から留めましょう。
+              </p>
+              <div class="edge-row"><span>合わせる辺：</span><span data-attach-for="A"></span></div>
+              <div class="part-visuals">
+                <div class="sheet-thumb" data-sheet-thumb="A"><span class="sheet-thumb__lbl">展開図の位置</span></div>
+                <div class="svg-deck"><div class="svg-card" data-svg-part="A"><span class="svg-card__label">Part A 折り線</span></div></div>
+              </div>
+            </article>
+
+            <article id="step-2" class="step-panel" data-step="2">
+              <div class="chapter__head">
+                <span class="chapter__index" aria-label="工程 2 / 9"><span class="frac-num">2</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                <span class="chapter__part-tag" style="background:#2563EB;">2. 後頭部 (B)</span>
+                <span class="chapter__time">約 4〜6分</span>
+              </div>
+              <h2 class="chapter__title">後頭部と頭頂をつけていきます</h2>
+              <p class="chapter__text">
+                先に後頭部を<span class="kw-warn">お椀みたいにまるく</span>折っておいてから、<span class="kw-part">Part A</span> の頭頂や耳まわりの番号に合わせて貼りつけましょう。
+              </p>
+              <div class="edge-row"><span>合わせる辺：</span><span data-attach-for="B"></span></div>
+              <div class="part-visuals">
+                <div class="sheet-thumb" data-sheet-thumb="B"><span class="sheet-thumb__lbl">展開図の位置</span></div>
+                <div class="svg-deck"><div class="svg-card" data-svg-part="B"><span class="svg-card__label">Part B 折り線</span></div></div>
+              </div>
+            </article>
+
+            <article id="step-3" class="step-panel" data-step="3">
+              <div class="chapter__head">
+                <span class="chapter__index" aria-label="工程 3 / 9"><span class="frac-num">3</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                <span class="chapter__part-tag" style="background:#0F766E;">3. 顎・首 (C)</span>
+                <span class="chapter__time">約 2〜3分</span>
+              </div>
+              <h2 class="chapter__title">あごの下から首元をつなげます</h2>
+              <p class="chapter__text">
+                <span class="kw-val">赤い谷折り</span>を<span class="kw-warn">先に折ってから</span>あごの下へ貼ると、あごのラインがきれいに仕上がります。
+              </p>
+              <div class="edge-row"><span>合わせる辺：</span><span data-attach-for="C"></span></div>
+              <div class="part-visuals">
+                <div class="sheet-thumb" data-sheet-thumb="C"><span class="sheet-thumb__lbl">展開図の位置</span></div>
+                <div class="svg-deck"><div class="svg-card" data-svg-part="C"><span class="svg-card__label">Part C 折り線</span></div></div>
+              </div>
+            </article>
+
+            <article id="step-4" class="step-panel" data-step="4">
+              <div class="chapter__head">
+                <span class="chapter__index" aria-label="工程 4 / 9"><span class="frac-num">4</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                <span class="chapter__part-tag" style="background:#475569;">4. 襟・肩 (D)</span>
+                <span class="chapter__time">約 5〜8分</span>
+              </div>
+              <h2 class="chapter__title">襟と肩まわりを作っていきましょう</h2>
+              <p class="chapter__text">
+                先に<span class="kw-mtn">山折り</span>・<span class="kw-val">谷折り</span>で襟元の段差を作ってから、<span class="kw-part">あご下（17–20）</span>から<span class="kw-part">胸元（25, 27–29）</span>へ順番に貼っていきます。
+              </p>
+              <div class="edge-row"><span>合わせる辺：</span><span data-attach-for="D"></span></div>
+              <div class="part-visuals">
+                <div class="sheet-thumb" data-sheet-thumb="D"><span class="sheet-thumb__lbl">展開図の位置</span></div>
+                <div class="svg-deck"><div class="svg-card" data-svg-part="D"><span class="svg-card__label">Part D 折り線</span></div></div>
+              </div>
+            </article>
+
+            <!-- Prusa-homage Gummi Break! (Shape-only SVG, ZERO text inside SVG!) -->
+            <article id="step-5" class="step-panel step-panel--gummi" data-step="5">
+              <div class="chapter__head">
+                <span class="chapter__index" aria-label="工程 5 / 9"><span class="frac-num">5</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                <span class="chapter__part-tag" style="background:#7C3AED;">休憩</span>
+                <span class="chapter__time">約 1〜2分</span>
+              </div>
+              <h2 class="chapter__title">ちょっと一息、グミ休憩です</h2>
+              <div class="ikea-frame ikea-frame--gummi">
+                <svg viewBox="0 0 280 96" fill="none" stroke="#1a1d24" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" role="img" aria-label="円錐形のグミと角丸四角形の硬めグミを食べてリフレッシュする図解">
+                  <!-- Conical pyramid gummi drops (Shigekix shape) with sour crystals -->
+                  <g>
+                    <!-- Rear cone -->
+                    <path d="M52 24 C54 20 58 20 60 24 L74 58 C75 62 71 66 56 66 C41 66 37 62 38 58 Z" fill="#A855F7" stroke="#1a1d24" stroke-width="1.8"/>
+                    <!-- Front cone -->
+                    <path d="M31 32 C33 28 37 28 39 32 L52 66 C53 70 49 74 35 74 C21 74 17 70 18 66 Z" fill="#7C3AED" stroke="#1a1d24" stroke-width="1.8"/>
+                    <!-- Sour powder specks -->
+                    <circle cx="30" cy="48" r="1.4" fill="#FFFFFF" stroke="none"/>
+                    <circle cx="39" cy="54" r="1.3" fill="#FFFFFF" stroke="none"/>
+                    <circle cx="27" cy="61" r="1.3" fill="#FFFFFF" stroke="none"/>
+                    <circle cx="42" cy="64" r="1.2" fill="#FFFFFF" stroke="none"/>
+                    <circle cx="57" cy="40" r="1.3" fill="#FFFFFF" stroke="none"/>
+                    <circle cx="63" cy="52" r="1.2" fill="#FFFFFF" stroke="none"/>
+                    <!-- Small cone beside -->
+                    <path d="M68 44 C69.5 41 72.5 41 74 44 L83 68 C84 71 81 74 71 74 C61 74 58 71 59 68 Z" fill="#C084FC" stroke="#1a1d24" stroke-width="1.7"/>
+                    <circle cx="71" cy="60" r="1.2" fill="#FFFFFF" stroke="none"/>
+                  </g>
+
+                  <!-- Divider slash -->
+                  <line x1="94" y1="68" x2="104" y2="28" stroke="#9CA3AF" stroke-width="1.8"/>
+
+                  <!-- Rounded-corner square nugget gummies (Ninja Meshi Iron Armor shape) -->
+                  <g>
+                    <!-- Rear nugget -->
+                    <rect x="132" y="25" width="31" height="30" rx="8" fill="#5B21B6" stroke="#1a1d24" stroke-width="1.8"/>
+                    <path d="M139 33 Q147 30 154 33" stroke="#DDD6FE" stroke-width="2.2" fill="none"/>
+                    <!-- Front nugget -->
+                    <rect x="114" y="42" width="33" height="32" rx="9" fill="#4C1D95" stroke="#1a1d24" stroke-width="1.8"/>
+                    <path d="M121 51 Q130 47.5 138 51" stroke="#EDE9FE" stroke-width="2.3" fill="none"/>
+                    <ellipse cx="122" cy="62" rx="2.4" ry="1.4" transform="rotate(-24 122 62)" fill="#A78BFA" stroke="none" opacity="0.65"/>
+                  </g>
+
+                  <!-- Arrow -->
+                  <path d="M178 48 L202 48 M196 42 L203 48 L196 54" stroke="#1a1d24" stroke-width="2.2"/>
+
+                  <!-- Refreshed smiling builder with energy rays -->
+                  <g>
+                    <circle cx="236" cy="40" r="10.5" fill="#FFFFFF" stroke="#1a1d24" stroke-width="2"/>
+                    <path d="M231.5 38 L234 38 M238 38 L240.5 38" stroke="#1a1d24" stroke-width="2"/>
+                    <path d="M231.5 43.5 Q236 48 240.5 43.5" stroke="#1a1d24" stroke-width="1.9"/>
+                    <path d="M221 76 Q221 54 236 54 Q251 54 251 76" fill="#FFFFFF" stroke="#1a1d24" stroke-width="2"/>
+                    <!-- Radiating energy sparks -->
+                    <line x1="252" y1="26" x2="258" y2="21" stroke="#7C3AED" stroke-width="2"/>
+                    <line x1="256" y1="35" x2="264" y2="33" stroke="#7C3AED" stroke-width="2"/>
+                    <line x1="246" y1="21" x2="249" y2="14" stroke="#7C3AED" stroke-width="2"/>
+                  </g>
+                </svg>
+              </div>
+              <p class="chapter__text">
+                ここで前半戦はおしまい！<a class="gummi-link" href="https://shigekix.com/" target="_blank" rel="noopener noreferrer">激シゲキックス</a>か<a class="gummi-link" href="https://www.uha-mikakuto.co.jp/ninjameshi/" target="_blank" rel="noopener noreferrer">忍者めし（鉄の鎧）</a>を<span class="kw-part">1〜2粒</span>食べて、<span class="kw-warn">酸味と硬い食感</span>で集中力をチャージしてから後半へ進みましょう。
+              </p>
+            </article>
+
+            <article id="step-6" class="step-panel" data-step="6">
+              <div class="chapter__head">
+                <span class="chapter__index" aria-label="工程 6 / 9"><span class="frac-num">6</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                <span class="chapter__part-tag" style="background:#6D28D9;">6. 右肩 (E)</span>
+                <span class="chapter__time">約 1〜2分</span>
+              </div>
+              <h2 class="chapter__title">右肩と袖をつけていきます</h2>
+              <p class="chapter__text">
+                <span class="kw-part">辺 32</span> で前面とつないだら、まだ背中が開いているうちに<span class="kw-warn">内側から指でぎゅっと押さえて</span>固定しましょう。
+              </p>
+              <div class="edge-row"><span>合わせる辺：</span><span data-attach-for="E"></span></div>
+              <div class="part-visuals">
+                <div class="sheet-thumb" data-sheet-thumb="E"><span class="sheet-thumb__lbl">展開図の位置</span></div>
+                <div class="svg-deck"><div class="svg-card" data-svg-part="E"><span class="svg-card__label">Part E 折り線</span></div></div>
+              </div>
+            </article>
+
+            <article id="step-7" class="step-panel" data-step="7">
+              <div class="chapter__head">
+                <span class="chapter__index" aria-label="工程 7 / 9"><span class="frac-num">7</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                <span class="chapter__part-tag" style="background:#C2410C;">7. 背中 (F・G)</span>
+                <span class="chapter__time">約 4〜6分</span>
+              </div>
+              <h2 class="chapter__title">背中と襟をまとめて閉じます</h2>
+              <p class="chapter__text">
+                先に <span class="kw-part">Part F</span> と <span class="kw-part">Part G</span> を<span class="kw-part">辺 43–45</span> で1枚につなげてから、後頭部と両肩へ順に貼っていきます。<span class="kw-warn">底面はまだ開けたまま</span>にしておきましょう。
+              </p>
+              <div class="edge-row"><span>合わせる辺：</span><span data-attach-for="F,G"></span></div>
+              <div class="part-visuals">
+                <div class="sheet-thumb" data-sheet-thumb="F,G"><span class="sheet-thumb__lbl">展開図の位置</span></div>
+                <div class="svg-deck">
+                  <div class="svg-card" data-svg-part="F"><span class="svg-card__label">Part F</span></div>
+                  <div class="svg-card" data-svg-part="G"><span class="svg-card__label">Part G</span></div>
+                </div>
+              </div>
+            </article>
+
+            <article id="step-8" class="step-panel" data-step="8">
+              <div class="chapter__head">
+                <span class="chapter__index" aria-label="工程 8 / 9"><span class="frac-num">8</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                <span class="chapter__part-tag" style="background:#334155;">8. 底面 (H)</span>
+                <span class="chapter__time">約 2〜4分</span>
+              </div>
+              <h2 class="chapter__title">最後に底面でフタをします</h2>
+              <p class="chapter__text">
+                ぐらつかないようにしたいときは、閉じる前に中に<strong class="kw-warn">へそくり</strong>を忍ばせてから、<span class="kw-part">辺 47–54</span> を順に留めて底を平らに整えましょう。
+              </p>
+              <div class="edge-row"><span>合わせる辺：</span><span data-attach-for="H"></span></div>
+              <div class="part-visuals">
+                <div class="sheet-thumb" data-sheet-thumb="H"><span class="sheet-thumb__lbl">展開図の位置</span></div>
+                <div class="svg-deck"><div class="svg-card" data-svg-part="H"><span class="svg-card__label">Part H 折り線</span></div></div>
+              </div>
+            </article>
+
+            <article id="step-9" class="step-panel" data-step="9">
+              <div class="chapter__head">
+                <span class="chapter__index" aria-label="工程 9 / 9"><span class="frac-num">9</span><span class="frac-sep">/</span><span class="frac-den">9</span></span>
+                <span class="chapter__part-tag" style="background:#0F766E;">完成</span>
+                <span class="chapter__time">合計 約 25〜45分</span>
+              </div>
+              <h2 class="chapter__title">完成しました！</h2>
+              <p class="chapter__text">
+                <span class="kw-part">全8パーツ</span>の組み立て完了です。村瀨も喜んでいますね。余ったグミも<span class="nowrap">食べきりましょう。</span>
+              </p>
+            </article>
+
+            </div>
+          </div>
+
+          <!-- YouTube Shorts PC-style Floating Step & Playback Controls -->
+          <div class="shorts-nav" role="group" aria-label="工程移動・再生操作">
+            <button type="button" id="btn-step-prev" class="shorts-btn" aria-label="もどる！" title="もどる！" data-tip="もどる！" disabled>
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 15l-6-6-6 6"/></svg>
+            </button>
+            <button type="button" id="btn-step-next" class="shorts-btn" aria-label="オッケー！" title="オッケー！" data-tip="オッケー！">
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <span class="shorts-sep" aria-hidden="true"></span>
+            <button type="button" id="btn-autoplay" class="shorts-btn shorts-btn--play" aria-pressed="false" aria-label="自動再生" title="自動再生" data-tip="自動再生">
+              <svg class="icon-play" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><path d="M8 5.5v13l10.5-6.5z"/></svg>
+              <svg class="icon-pause" viewBox="0 0 24 24" width="20" height="20" fill="currentColor" aria-hidden="true"><rect x="6.5" y="5" width="4" height="14" rx="1"/><rect x="13.5" y="5" width="4" height="14" rx="1"/></svg>
+            </button>
+            <button type="button" id="btn-restart" class="shorts-btn" aria-label="最初に戻る" title="最初に戻る" data-tip="最初に戻る">
+              <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="6" y1="6" x2="6" y2="18"/><polygon points="18,6 9,12 18,18" fill="currentColor" stroke="none"/></svg>
+            </button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <!-- Download & Convenience-Store Print Section (Indigo Navy) -->
+    <section id="download" class="download-band" aria-labelledby="download-heading">
+      <div class="container">
+        <div class="download-header">
+          <h2 id="download-heading" class="download-header__title">展開図はこちらからどうぞ</h2>
+          <p class="download-header__sub">A4サイズ（1/3.6）を基準に設計しています。お好みの用紙サイズに合わせて拡大・縮小して<span class="nowrap">印刷できます。</span></p>
+        </div>
+
+        <div class="dl-grid">
+          <a href="assets/murase_ryosuke_papercraft.pdf" download="murase_ryosuke_papercraft.pdf" class="dl-card">
+            <div class="dl-card__meta">
+              <span class="format-badge">PDF</span>
+              <span class="version-badge">V1.0</span>
+              <span class="rec-badge">仕上がり重視</span>
+            </div>
+            <h3 class="dl-card__title">村瀨紙芸（折り線なし）</h3>
+            <p class="dl-card__desc">印刷面に折り線を入れず、外側の目盛りで折り筋をつけるクリーン版です。</p>
+            <span class="dl-card__file">murase_ryosuke_papercraft.pdf</span>
+            <span class="dl-card__action">ダウンロード →</span>
+          </a>
+
+          <a href="assets/murase_ryosuke_papercraft_guide.pdf" download="murase_ryosuke_papercraft_guide.pdf" class="dl-card">
+            <div class="dl-card__meta">
+              <span class="format-badge">PDF</span>
+              <span class="version-badge">V1.0</span>
+            </div>
+            <h3 class="dl-card__title">村瀨紙芸（折り線ガイド付き）</h3>
+            <p class="dl-card__desc">山折り（破線）と谷折り（一点鎖線）を色分けした補助線入り版です。</p>
+            <span class="dl-card__file">murase_ryosuke_papercraft_guide.pdf</span>
+            <span class="dl-card__action">ダウンロード →</span>
+          </a>
+        </div>
+
+        <div class="print-note-card">
+          <h3 class="print-note-card__title">コンビニでもそのまま印刷できます</h3>
+          <p class="print-note-card__text">
+            以下の予約番号・QRコードをコンビニのマルチコピー機に入力すると、そのまま印刷できます。有効期限後は上のPDFをダウンロードしてご自身で登録・印刷してください。
+          </p>
+          <div id="netprint-codes" class="netprint-codes" hidden></div>
+        </div>
+
+        <footer class="site-footer">
+          <span>村瀨紙芸 <span class="footer-sub">1/3.6</span></span>
+          <a href="#" class="nav-link">ページの先頭へ ↑</a>
+        </footer>
+      </div>
+    </section>
+  </main>
+
+  <!-- Full 6-Panel Parody Comic Modal (opened by clicking 「用意するもの」) -->
+  <div id="comic-lightbox" class="comic-lightbox" role="dialog" aria-modal="true" aria-labelledby="comic-modal-title" hidden>
+    <div class="comic-parody">
+      <div class="comic-parody__head">
+        <h2 id="comic-modal-title" class="comic-parody__title"><span>村瀨紙芸のつくりかた</span></h2>
+        <button type="button" id="comic-lightbox-close" class="comic-lightbox__close" aria-label="閉じる">×</button>
+      </div>
+      <div class="comic-grid">
+        <!-- Panel 1: Tools illustration (borderless white) -->
+        <div class="comic-cell comic-cell--tools">
+          <div class="comic-tools-head"><span>用意するもの：</span></div>
+          <svg class="comic-tools-svg" viewBox="0 0 280 236" role="img" aria-label="用意するもの：展開図A4、ハサミまたはデザインナイフ、金属定規、木工用ボンド、インク切れボールペン">
+            <use href="#diagram-tools" />
+          </svg>
+        </div>
+
+        <!-- Panel 2 -->
+        <figure class="comic-cell">
+          <div class="comic-img-wrap">
+            <img src="assets/comic_p2.jpg" alt="展開図を折りながらボンドでぐちゃぐちゃに貼り合わせる様子" width="640" height="640" loading="lazy" />
+          </div>
+          <figcaption class="comic-caption">はじめに、展開図をボンドで<br />やさしく貼り合わせて……</figcaption>
+        </figure>
+
+        <!-- Panel 3 -->
+        <figure class="comic-cell">
+          <div class="comic-img-wrap">
+            <img src="assets/comic_p3.jpg" alt="ぐちゃぐちゃになってしまったペーパークラフトを無表情で見つめる村瀨" width="640" height="640" loading="lazy" />
+          </div>
+          <figcaption class="comic-caption">ちくしょう！　だいなしにしやがった！<br />村瀨はいつもそうだ。</figcaption>
+        </figure>
+
+        <!-- Panel 4 -->
+        <figure class="comic-cell">
+          <div class="comic-img-wrap">
+            <img src="assets/comic_p4.jpg" alt="両手で顔を覆い絶望する村瀨" width="640" height="640" loading="lazy" />
+          </div>
+          <figcaption class="comic-caption">この紙は村瀨の顔面そのものだ。<br />村瀨はいつも失敗ばかりだ。</figcaption>
+        </figure>
+
+        <!-- Panel 5 -->
+        <figure class="comic-cell">
+          <div class="comic-img-wrap">
+            <img src="assets/comic_p5.jpg" alt="机に突っ伏して頭を抱える村瀨" width="640" height="640" loading="lazy" />
+          </div>
+          <figcaption class="comic-caption">村瀨はいろんなことに手を付けるが、<br />ひとつだってやり遂げられない。</figcaption>
+        </figure>
+
+        <!-- Panel 6 -->
+        <figure class="comic-cell">
+          <div class="comic-img-wrap">
+            <img src="assets/comic_p6.jpg" alt="机の下で丸くなってうずくまる村瀨" width="640" height="640" loading="lazy" />
+          </div>
+          <figcaption class="comic-caption">誰も村瀨を愛さない。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </div>
+
+  <!-- SVG Fold Map Zoom Lightbox -->
+  <div id="svg-lightbox" class="svg-lightbox" role="dialog" aria-modal="true" aria-labelledby="svg-lightbox-title" hidden>
+    <div class="svg-lightbox__panel">
+      <div class="svg-lightbox__head">
+        <h3 id="svg-lightbox-title" class="svg-lightbox__title">折り線の拡大</h3>
+        <button type="button" id="svg-lightbox-close" class="svg-lightbox__close" aria-label="閉じる">×</button>
+      </div>
+      <div id="svg-lightbox-body" class="svg-lightbox__body"></div>
+      <div class="fold-legend">
+        <span class="legend-item"><span class="swatch swatch--mtn"></span>山折り</span>
+        <span class="legend-item"><span class="swatch swatch--val"></span>谷折り</span>
+        <span class="legend-item"><span class="swatch swatch--seam"></span>接着辺</span>
+      </div>
+    </div>
+  </div>
+
+  <!-- QR Code Zoom Lightbox -->
+  <div id="qr-lightbox" class="qr-lightbox" role="dialog" aria-modal="true" aria-labelledby="qr-lightbox-title" hidden>
+    <div class="qr-lightbox__panel">
+      <div class="svg-lightbox__head">
+        <h3 id="qr-lightbox-title" class="svg-lightbox__title">ネットワークプリント QRコード</h3>
+        <button type="button" id="qr-lightbox-close" class="svg-lightbox__close" aria-label="閉じる">×</button>
+      </div>
+      <div class="qr-lightbox__body">
+        <img id="qr-lightbox-img" class="qr-lightbox__img" src="assets/netprint_qr.png" alt="ネットワークプリント用QRコード（拡大）" width="346" height="346" />
+        <span id="qr-lightbox-code" class="qr-lightbox__code"></span>
+      </div>
+    </div>
+  </div>
+
+  <script src="js/vendor/gsap.min.js"></script>
+  <script src="js/vendor/ScrollTrigger.min.js"></script>
+  <script src="data/model_data.js"></script>
+  <script src="js/viewer3d.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>
